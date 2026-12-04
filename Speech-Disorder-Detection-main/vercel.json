@@ -1,0 +1,11 @@
+{
+  "installCommand": "npm install --prefix \"FRONTEND/Speech Disorder Detection\"",
+  "buildCommand": "npm run build --prefix \"FRONTEND/Speech Disorder Detection\"",
+  "outputDirectory": "FRONTEND/Speech Disorder Detection/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
